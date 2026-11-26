@@ -1,0 +1,43 @@
+{
+  "name": "pyscript_template",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Production-ready PyScript + Tailwind CSS v4 + Pydantic v2 frontend template",
+  "scripts": {
+    "dev": "uv run python scripts/dev.py",
+    "build": "npx @tailwindcss/cli -i ./src/styles/global.css -o ./public/assets/tailwind.css --minify",
+    "preview": "uv run python scripts/dev.py",
+    "type-check": "uv run mypy src",
+    "lint": "uv run ruff check src scripts",
+    "format": "uv run ruff format src scripts && npx prettier --write \"**/*.{html,css,json,md}\"",
+    "prepare": "husky"
+  },
+  "lint-staged": {
+    "*.py": [
+      "uv run ruff check --fix",
+      "uv run ruff format"
+    ],
+    "*.{html,css,json,md}": [
+      "prettier --write"
+    ]
+  },
+  "keywords": [
+    "pyscript",
+    "python",
+    "tailwindcss",
+    "pydantic",
+    "wasm"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@commitlint/cli": "^20.5.3",
+    "@commitlint/config-conventional": "^20.5.3",
+    "@tailwindcss/cli": "^4.3.5",
+    "husky": "^9.1.7",
+    "lint-staged": "^16.4.0",
+    "prettier": "^3.10.1",
+    "prettier-plugin-tailwindcss": "^0.8.1",
+    "tailwindcss": "^4.3.5"
+  }
+}

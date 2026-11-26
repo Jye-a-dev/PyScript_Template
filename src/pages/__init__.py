@@ -1,0 +1,1 @@
+"""Thin page controllers package."""

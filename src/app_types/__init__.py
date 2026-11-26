@@ -1,0 +1,1 @@
+"""Global application types package."""

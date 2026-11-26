@@ -1,0 +1,1 @@
+"""Example feature types package."""

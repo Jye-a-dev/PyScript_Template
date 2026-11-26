@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PyScript Template</title>
+    <link rel="icon" type="image/svg+xml" href="./public/favicon.svg" />
+    <link rel="stylesheet" href="./public/assets/tailwind.css" />
+    <link rel="stylesheet" href="https://pyscript.net/releases/2026.7.2/core.css" />
+    <script type="module" src="https://pyscript.net/releases/2026.7.2/core.js"></script>
+  </head>
+  <body class="min-h-screen bg-slate-950 text-slate-100 antialiased">
+    <div id="app" class="min-h-screen">
+      <div class="flex min-h-screen items-center justify-center">
+        <div class="flex items-center gap-3 text-sm text-slate-400">
+          <span
+            class="inline-block h-4 w-4 animate-spin rounded-full border-2 border-sky-400 border-t-transparent"
+          ></span>
+          <span>Initializing PyScript Wasm runtime...</span>
+        </div>
+      </div>
+    </div>
+    <script type="py" src="./src/main.py" config="./pyscript.toml"></script>
+  </body>
+</html>
